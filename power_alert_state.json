@@ -4,7 +4,7 @@
   "last_daily_report_date": "2026-12-24",
   "last_power_value": 13.33,
   "last_low_power_notified_value": -1.0,
-  "daily_start_power": 16.4,
-  "daily_start_date": "2026-12-24",
-  "last_reading_time": "2026-12-24T19:20:36.495776+08:00"
+  "daily_start_power": 13.33,
+  "daily_start_date": "2026-12-25",
+  "last_reading_time": "2026-12-25T02:38:12.936925+08:00"
 }
