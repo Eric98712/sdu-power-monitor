@@ -1,10 +1,10 @@
 {
   "low_power_count": 0,
   "error_count": 0,
-  "last_daily_report_date": "2026-12-23",
-  "last_power_value": 16.4,
+  "last_daily_report_date": "2026-12-24",
+  "last_power_value": 13.33,
   "last_low_power_notified_value": -1.0,
   "daily_start_power": 16.4,
   "daily_start_date": "2026-12-24",
-  "last_reading_time": "2026-12-24T02:55:46.022615+08:00"
+  "last_reading_time": "2026-12-24T08:09:48.273190+08:00"
 }
