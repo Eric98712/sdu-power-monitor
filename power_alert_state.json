@@ -2,9 +2,9 @@
   "low_power_count": 0,
   "error_count": 0,
   "last_daily_report_date": "2026-12-29",
-  "last_power_value": 17.12,
+  "last_power_value": 14.38,
   "last_low_power_notified_value": -1.0,
-  "daily_start_power": 0.38,
-  "daily_start_date": "2026-12-29",
-  "last_reading_time": "2026-12-29T20:18:04.652082+08:00"
+  "daily_start_power": 14.38,
+  "daily_start_date": "2026-12-30",
+  "last_reading_time": "2026-12-30T06:07:46.905112+08:00"
 }
